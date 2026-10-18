@@ -1,32 +1,8 @@
 {
-  "updated": "12 Oct 2026",
-  "windowLabel": "12 Oct 2026 to end Apr 2027",
-  "nextRefresh": "Mon 19 Oct 2026, 07:00 JST",
+  "updated": "19 Oct 2026",
+  "windowLabel": "19 Oct 2026 to end Apr 2027",
+  "nextRefresh": "Mon 26 Oct 2026, 07:00 JST",
   "events": [
-    {
-      "m": "Oct 2026",
-      "d": "-",
-      "dow": "",
-      "iso": "2026-10-18",
-      "jp": "今熊野観音寺 月次（観音会・御影供）",
-      "en": "Sub-temple monthly services (Kannon-e 18th, Kobo Daishi 21st)",
-      "tier": "note",
-      "status": "confirmed",
-      "url": "https://www.kannon.jp/nenju-gyoji",
-      "range": "18 / 21"
-    },
-    {
-      "m": "Oct 2026",
-      "d": "18",
-      "dow": "Sun",
-      "iso": "2026-10-18",
-      "jp": "即成院 二十五菩薩お練り供養法会",
-      "en": "Sokujo-in Twenty-five Bodhisattvas procession",
-      "tier": "block",
-      "status": "confirmed",
-      "url": "https://www.gensegokuraku.com/お練り供養",
-      "nt": "Flagship autumn ritual (3rd Sunday of October): ~300-person procession across a 50m bridge, from 13:00."
-    },
     {
       "m": "Oct 2026",
       "d": "24",
@@ -222,6 +198,18 @@
       "d": "-",
       "dow": "",
       "iso": "2027-03-18",
+      "jp": "今熊野観音寺 月次（観音会・御影供）",
+      "en": "Sub-temple monthly services (Kannon-e 18th, Kobo Daishi 21st)",
+      "tier": "note",
+      "status": "confirmed",
+      "url": "https://www.kannon.jp/nenju-gyoji",
+      "range": "18 / 21"
+    },
+    {
+      "m": "Apr 2027",
+      "d": "-",
+      "dow": "",
+      "iso": "2027-04-18",
       "jp": "今熊野観音寺 月次（観音会・御影供）",
       "en": "Sub-temple monthly services (Kannon-e 18th, Kobo Daishi 21st)",
       "tier": "note",
