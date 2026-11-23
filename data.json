@@ -1,7 +1,7 @@
 {
-  "updated": "16 Nov 2026",
-  "windowLabel": "16 Nov 2026 to end May 2027",
-  "nextRefresh": "Mon 23 Nov 2026, 07:00 JST",
+  "updated": "23 Nov 2026",
+  "windowLabel": "23 Nov 2026 to end May 2027",
+  "nextRefresh": "Mon 30 Nov 2026, 07:00 JST",
   "events": [
     {
       "m": "Nov 2026",
@@ -27,18 +27,6 @@
       "url": "https://www.kannon.jp/nenju-gyoji",
       "range": "~Nov 15 - 30",
       "nt": "Projected from 2025 pattern; confirm in late October."
-    },
-    {
-      "m": "Nov 2026",
-      "d": "-",
-      "dow": "",
-      "iso": "2026-11-18",
-      "jp": "今熊野観音寺 月次（観音会・御影供）",
-      "en": "Sub-temple monthly services (Kannon-e 18th, Kobo Daishi 21st)",
-      "tier": "note",
-      "status": "confirmed",
-      "url": "https://www.kannon.jp/nenju-gyoji",
-      "range": "18 / 21"
     },
     {
       "m": "Nov 2026",
@@ -198,6 +186,18 @@
       "d": "-",
       "dow": "",
       "iso": "2027-04-18",
+      "jp": "今熊野観音寺 月次（観音会・御影供）",
+      "en": "Sub-temple monthly services (Kannon-e 18th, Kobo Daishi 21st)",
+      "tier": "note",
+      "status": "confirmed",
+      "url": "https://www.kannon.jp/nenju-gyoji",
+      "range": "18 / 21"
+    },
+    {
+      "m": "May 2027",
+      "d": "-",
+      "dow": "",
+      "iso": "2027-05-18",
       "jp": "今熊野観音寺 月次（観音会・御影供）",
       "en": "Sub-temple monthly services (Kannon-e 18th, Kobo Daishi 21st)",
       "tier": "note",
