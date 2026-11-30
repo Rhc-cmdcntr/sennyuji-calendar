@@ -1,7 +1,7 @@
 {
-  "updated": "23 Nov 2026",
-  "windowLabel": "23 Nov 2026 to end May 2027",
-  "nextRefresh": "Mon 30 Nov 2026, 07:00 JST",
+  "updated": "30 Nov 2026",
+  "windowLabel": "30 Nov 2026 to end May 2027",
+  "nextRefresh": "Mon 7 Dec 2026, 07:00 JST",
   "events": [
     {
       "m": "Nov 2026",
@@ -27,18 +27,6 @@
       "url": "https://www.kannon.jp/nenju-gyoji",
       "range": "~Nov 15 - 30",
       "nt": "Projected from 2025 pattern; confirm in late October."
-    },
-    {
-      "m": "Nov 2026",
-      "d": "20",
-      "dow": "Fri",
-      "iso": "2026-11-20",
-      "jp": "雲龍院 秋の特別拝観・ライトアップ",
-      "en": "Unryu-in autumn viewing and evening light-up",
-      "tier": "heavy",
-      "status": "projected",
-      "url": "https://ja.kyoto.travel/event/single.php?event_id=4064",
-      "range": "~Nov 20 - 24"
     },
     {
       "m": "Dec 2026",
