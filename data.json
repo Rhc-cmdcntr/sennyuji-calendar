@@ -1,7 +1,7 @@
 {
-  "updated": "30 Nov 2026",
-  "windowLabel": "30 Nov 2026 to end May 2027",
-  "nextRefresh": "Mon 7 Dec 2026, 07:00 JST",
+  "updated": "7 Dec 2026",
+  "windowLabel": "7 Dec 2026 to end Jun 2027",
+  "nextRefresh": "Mon 14 Dec 2026, 07:00 JST",
   "events": [
     {
       "m": "Nov 2026",
@@ -14,19 +14,6 @@
       "status": "projected",
       "url": "https://ja.kyoto.travel/event/single.php?event_id=13148",
       "range": "~Nov 2 - Dec 28 (Mon)"
-    },
-    {
-      "m": "Nov 2026",
-      "d": "15",
-      "dow": "Sun",
-      "iso": "2026-11-15",
-      "jp": "今熊野観音寺 紅葉まつり／紅葉 見頃",
-      "en": "Autumn-foliage festival and peak leaves",
-      "tier": "heavy",
-      "status": "projected",
-      "url": "https://www.kannon.jp/nenju-gyoji",
-      "range": "~Nov 15 - 30",
-      "nt": "Projected from 2025 pattern; confirm in late October."
     },
     {
       "m": "Dec 2026",
